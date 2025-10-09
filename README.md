@@ -4,8 +4,6 @@
   <img src="https://img.shields.io/github/v/release/ispace-top/iPanel?style=for-the-badge&logo=github" alt="最新版本">
   <img src="https://img.shields.io/docker/pulls/wapedkj/ipanel?style=for-the-badge&logo=docker" alt="Docker Pulls">
   <img src="https://img.shields.io/github/actions/workflow/status/ispace-top/iPanel/docker-publish.yml?style=for-the-badge&logo=githubactions" alt="构建状态">
-  <img src="https://img.shields.io/github/last-commit/ispace-top/iPanel?style=for-the-badge&logo=git" alt="最后提交">
-  <img src="https://img.shields.io/github/languages/top/ispace-top/iPanel?style=for-the-badge&logo=typescript" alt="主要语言">
 </p>
 
 <p align="center">

@@ -4,6 +4,7 @@
   <img src="https://img.shields.io/github/v/release/ispace-top/iPanel?style=for-the-badge&logo=github" alt="最新版本">
   <img src="https://img.shields.io/docker/pulls/wapedkj/ipanel?style=for-the-badge&logo=docker" alt="Docker Pulls">
   <img src="https://img.shields.io/github/actions/workflow/status/ispace-top/iPanel/docker-publish.yml?style=for-the-badge&logo=githubactions" alt="构建状态">
+  <a href="https://github.com/ispace-top/iPanel/stargazers"><img src="https://img.shields.io/github/stars/ispace-top/iPanel?style=for-the-badge&logo=github&color=e8b44c" alt="GitHub Stars"></a>
 </p>
 
 <p align="center">
@@ -266,6 +267,7 @@ iPanel 提供了灵活的部署方式，您可以根据需求选择最适合您�
 
 *   <b>提交 Issue</b>: 如果您发现了 Bug 或有好的想法，请在 [Issues](https://github.com/ispace-top/iPanel/issues) 页面提交。
 *   <b>Pull Request</b>: 如果您想贡献代码，请先 Fork 本仓库，在您自己的分支上进行修改，然后提交 Pull Request。
+*   <b>Star</b>: 如果 iPanel 对你有帮助，欢迎在 [GitHub](https://github.com/ispace-top/iPanel) 点个 ⭐ Star，让更多人看到它。
 
 ---
 

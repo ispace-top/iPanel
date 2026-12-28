@@ -3,7 +3,6 @@
 <p align="center">
   <img src="https://img.shields.io/github/v/release/ispace-top/iPanel?style=for-the-badge&logo=github" alt="最新版本">
   <img src="https://img.shields.io/docker/pulls/wapedkj/ipanel?style=for-the-badge&logo=docker" alt="Docker Pulls">
-  <img src="https://img.shields.io/github/actions/workflow/status/ispace-top/iPanel/docker-publish.yml?style=for-the-badge&logo=githubactions" alt="构建状态">
   <a href="https://github.com/ispace-top/iPanel/stargazers"><img src="https://img.shields.io/github/stars/ispace-top/iPanel?style=for-the-badge&logo=github&color=e8b44c" alt="GitHub Stars"></a>
 </p>
 
@@ -77,37 +76,6 @@ iPanel的网络限速和QoS功能特别适用于以下场景：
 - **ADSL/低带宽优化**: 在有限带宽下最大化利用网络资源
 - **移动热点管理**: 使用手机热点时精确控制流量使用，避免超出套餐限制
 - **网络拥塞处理**: 网络高峰期自动调整策略，维持基础服务的可用性
-
----
-
-## 🚀 技术架构概览
-
-iPanel 采用现代化的前后端分离架构，确保了高性能、高可维护性和卓越的用户体验。
-
-### 前端 (Frontend)
-
-*   <b>技术栈</b>: 纯 HTML、CSS (Tailwind CSS) 和原生 JavaScript (ES Modules)。
-*   <b>设计理念</b>: 遵循简洁、直观的 UI/UX 原则，融合玻璃拟物（Glassmorphism）设计风格，提供流畅的交互体验。
-*   <b>模块化</b>: 代码高度模块化，每个功能（如日期时间、天气、搜索、系统信息、导航）都封装为独立的组件，易于理解和扩展。
-*   <b>API 交互</b>: 通过异步 JavaScript (Fetch API) 与后端 API 进行高效通信，实时获取和更新数据。
-
-### 后端 (Backend)
-
-*   <b>技术栈</b>: Node.js (Express.js 框架) 和 TypeScript。
-*   <b>核心服务</b>: 提供 RESTful API 接口，负责：
-    *   <b>配置管理</b>: 持久化和读取用户配置（导航项、天气城市、背景设置等）。
-    *   <b>系统信息</b>: 调用系统命令（如 `cat /proc/cpuinfo`, `free -m`, `df -h`, `ip -s link show` 等）获取实时的 CPU、内存、磁盘和网络数据。
-    *   <b>天气服务</b>: 集成第三方天气 API (和风天气)，提供当前天气和多日预报。
-    *   <b>网络控制</b>: 实现网络限速（基于 `tc` 命令）和智能 QoS 策略管理，支持CAKE算法和HTB+fq_codel回退方案。
-    *   <b>文件上传</b>: 处理用户上传的自定义图标和背景图片。
-*   <b>安全性</b>: 敏感配置（如密码）经过哈希加密存储，确保数据安全。
-
-### 数据流 (Data Flow)
-
-1.  <b>初始化</b>: 前端应用启动时，通过 API 请求从后端获取初始配置和系统数据。
-2.  <b>用户交互</b>: 用户在前端进行操作（如修改设置、点击按钮），前端将数据通过 API 发送给后端。
-3.  <b>后端处理</b>: 后端接收请求，处理业务逻辑（如保存配置、执行系统命令、调用外部 API），并将结果返回给前端。
-4.  <b>实时更新</b>: 对于系统监控数据，前端会定时向后端发起请求，获取最新数据并更新界面。
 
 ---
 
@@ -236,28 +204,6 @@ iPanel 提供了灵活的部署方式，您可以根据需求选择最适合您�
 6.  <b>开始使用</b>
 
     在您的浏览器中访问 `http://您的宿主机IP地址:9257`，即可开始使用您的 iPanel！
-
----
-
-## 🛠️ 本地开发
-
-如果您想参与贡献或进行二次开发，可以按以下步骤设置本地环境：
-
-1.  <b>克隆本仓库</b>：
-    ```bash
-    git clone https://github.com/ispace-top/iPanel.git
-    cd iPanel
-    ```
-2.  <b>安装依赖</b>：
-    ```bash
-    yarn install # 或者 npm install
-    ```
-3.  <b>创建 `.env` 文件</b>并填入您的天气 API 密钥。
-4.  <b>启动开发服务器</b>：
-    ```bash
-    yarn dev # 或者 npm run dev
-    ```
-    现在，应用将在 `http://localhost:3000` 上运行，并会在代码变动时自动重启。
 
 ---
 
